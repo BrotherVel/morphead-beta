@@ -4,6 +4,10 @@ Plugin gratuito de amp de guitarra para **Windows** e **Mac**: um cabeçote que 
 
 É um **projeto pessoal, feito por hobby**, em fase de testes entre amigos. Não tem propaganda, não pede cadastro e não custa nada.
 
+## 📖 Manual
+
+**[Abrir o manual do Morphead (PDF)](Manual-Morphead.pdf)**: explica, sem termos técnicos, os **3 modos** (Morph, Blend e Stereo), o que cada knob faz, a biblioteca de IRs e algumas receitas de timbre para começar.
+
 ## ⬇️ Baixar
 
 Vá em **[Releases](../../releases/latest)** e baixe **um** destes arquivos:
